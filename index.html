@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dery Nur Syawal – Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: { fontFamily: {
+      head: ['"Bricolage Grotesque"', 'Georgia', 'serif'],
+      body: ['"Instrument Sans"', 'system-ui', 'sans-serif'] } } }
+  };
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-40 border-b" style="background: color-mix(in srgb, var(--bg) 92%, transparent); border-color: var(--line); backdrop-filter: blur(8px); padding-top: env(safe-area-inset-top, 0px);">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between" aria-label="Navigasi utama">
+    <a href="#home" class="font-head font-extrabold text-xl">Dery.</a>
+    <ul class="hidden md:flex gap-7" id="menuDesktop"></ul>
+    <div class="flex items-center gap-2">
+      <button id="themeBtn" class="btn btn-ghost !py-1.5 !px-3 text-sm" aria-label="Ganti tema">Tema</button>
+      <button id="menuBtn" class="md:hidden btn btn-ghost !py-1.5 !px-3 text-sm" aria-expanded="false" aria-controls="menuMobile">Menu</button>
+    </div>
+  </nav>
+  <ul id="menuMobile" class="hidden md:hidden px-5 pb-4 flex-col gap-3"></ul>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="max-w-6xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-5 gap-10 items-center">
+  <div class="md:col-span-3 order-2 md:order-1">
+    <p class="muted font-medium mb-3">Halo, saya Dery Nur Syawal</p>
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold">Mahasiswa Sistem Informasi yang <span id="typed" class="caret"></span></h1>
+    <p class="muted mt-5 max-w-xl text-lg">Saya membangun website, merapikan dokumen, dan merancang proses bisnis yang mudah dipahami. Berikut kumpulan karya saya selama kuliah.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#portfolio" class="btn btn-primary">Lihat proyek</a>
+      <a href="#contact" class="btn btn-ghost">Hubungi saya</a>
+    </div>
+  </div>
+  <div class="md:col-span-2 order-1 md:order-2 flex justify-center">
+    <img alt="Foto profil Dery Nur Syawal" class="w-48 h-48 sm:w-64 sm:h-64 md:w-72 md:h-72 rounded-full object-cover object-top border-4" style="border-color: var(--amber)"
+      src="images/foto.jpg">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="max-w-6xl mx-auto px-5 py-16">
+  <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Tentang saya</h2>
+  <div class="grid md:grid-cols-2 gap-8">
+    <div class="space-y-4 text-lg">
+      <p>Saya Dery Nur Syawal, mahasiswa Program Studi Sistem Informasi di Universitas Pamulang (Unpam) Serang, kelas 05SISM001.</p>
+      <p>Saya tertarik pada pengembangan web, analisis proses bisnis, dan penulisan akademik. Di luar kuliah, saya seorang orang tua yang belajar membagi waktu antara keluarga dan studi.</p>
+    </div>
+    <dl class="card p-6 grid grid-cols-[auto_1fr] gap-x-6 gap-y-3">
+      <dt class="muted">Nama</dt><dd class="font-semibold">Dery Nur Syawal</dd>
+      <dt class="muted">Kampus</dt><dd class="font-semibold">Universitas Pamulang, Serang</dd>
+      <dt class="muted">Program studi</dt><dd class="font-semibold">Sistem Informasi</dd>
+      <dt class="muted">Domisili</dt><dd class="font-semibold">Banten, Indonesia</dd>
+      <dt class="muted">Fokus</dt><dd class="font-semibold">Web, dokumen, analisis proses</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="max-w-6xl mx-auto px-5 py-16">
+  <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Kemampuan</h2>
+  <div id="skillList" class="grid md:grid-cols-2 gap-x-12 gap-y-6"></div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="max-w-6xl mx-auto px-5 py-16">
+  <h2 class="text-3xl md:text-4xl font-extrabold mb-6">Proyek per pertemuan</h2>
+  <div id="projectList" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="max-w-6xl mx-auto px-5 py-16">
+  <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Kontak</h2>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div class="space-y-3 text-lg">
+      <p>Ada pertanyaan atau ingin berkolaborasi? Kirim pesan lewat formulir ini atau hubungi saya langsung.</p>
+      <p><span class="muted">Email:</span> <a class="underline" href="mailto:deryns1958@gmail.com">deryns1958@gmail.com</a></p>
+      <p><span class="muted">GitHub:</span> <a class="underline" href="https://github.com/jejoystar" target="_blank" rel="noopener">github.com/jejoystar</a></p>
+      <p><span class="muted">Instagram:</span> @jejoystar</p>
+    </div>
+    <div class="card p-6">
+      <div id="contactForm" class="space-y-4" role="form" aria-label="Formulir kontak">
+        <div><label for="fName" class="block font-semibold mb-1">Nama</label><input id="fName" class="field" type="text" autocomplete="name"></div>
+        <div><label for="fEmail" class="block font-semibold mb-1">Email</label><input id="fEmail" class="field" type="email" autocomplete="email"></div>
+        <div><label for="fMsg" class="block font-semibold mb-1">Pesan</label><textarea id="fMsg" rows="4" class="field"></textarea></div>
+        <p id="formStatus" class="font-medium" aria-live="polite"></p>
+        <button id="sendBtn" class="btn btn-primary" type="button">Kirim pesan</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t mt-8" style="border-color: var(--line)">
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row justify-between gap-3 muted">
+    <p>© <span id="year"></span> Dery Nur Syawal. Dibuat untuk Project Portofolio Pemrograman Web 1.</p>
+    <a href="#home" class="underline">Kembali ke atas</a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
